@@ -1,0 +1,71 @@
+body {
+    /* Sử dụng font Quicksand mềm mại cho toàn bộ trang */
+    font-family: 'Quicksand', sans-serif; 
+    
+    /* Tạo hình nền họa tiết chấm bi chấm phá thay vì màu trơn */
+    background-color: #ffe6e6;
+    background-image: radial-gradient(#ffb6b9 2px, transparent 2px);
+    background-size: 30px 30px;
+    
+    text-align: center;
+    padding: 50px 20px;
+    overflow: hidden;
+}
+
+h1 {
+    /* Sử dụng font Dancing Script nét thanh đậm lãng mạn cho tiêu đề */
+    font-family: 'Dancing Script', cursive; 
+    color: #d63031;
+    font-size: 3.5rem; /* Làm to tiêu đề ra một chút */
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(214, 48, 49, 0.2); /* Thêm bóng chữ */
+}
+
+p {
+    color: #555;
+    font-size: 1.1rem;
+}
+
+.gift-box {
+    background-color: rgba(255, 255, 255, 0.9); /* Làm hộp quà hơi trong suốt */
+    border: 4px dashed #ff7675;
+    border-radius: 20px;
+    padding: 40px 20px;
+    margin: 30px auto;
+    max-width: 450px;
+    min-height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 25px rgba(255, 118, 117, 0.3); /* Bóng đổ màu hồng mềm mại */
+}
+
+#gift-text {
+    color: #e84393;
+    font-size: 24px;
+    margin: 0;
+    line-height: 1.5; /* Khoảng cách dòng cho dễ đọc nếu text dài */
+}
+
+button {
+    background-color: #ff7675;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 20px;
+    font-weight: 700;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(214, 48, 49, 0.3);
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #d63031;
+}
+
+button:disabled {
+    background-color: #b2bec3;
+    cursor: not-allowed;
+    box-shadow: none;
+}
